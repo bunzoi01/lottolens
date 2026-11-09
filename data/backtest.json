@@ -9,157 +9,147 @@
    "6": 6
   },
   "games": 1040,
-  "mean_matches": 0.8067307692307693,
+  "mean_matches": 0.8038461538461539,
   "prize_games": 14,
   "prize_rate": 0.013461538461538462
  },
  "algo_version": "1.0",
  "combos_per_draw": 10,
- "created_at": "2026-11-01T03:21:15+00:00",
+ "created_at": "2026-11-09T02:22:39+00:00",
  "draws": 104,
- "empirical_p": 0.34,
- "first_draw": "2024-11-09",
- "last_draw": "2026-10-31",
+ "empirical_p": 0.41,
+ "first_draw": "2024-11-16",
+ "last_draw": "2026-11-07",
  "params_hash": "2ab681864284",
  "per_draw": [
   {
    "algo_best_matches": 2,
    "algo_cum": 0,
    "algo_wins": 0,
-   "draw_date": "2024-11-09",
-   "random_cum_mean": 0.135,
-   "random_cum_p05": 0.0,
-   "random_cum_p95": 1.0,
-   "random_mean_wins": 0.135
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 0,
-   "algo_wins": 0,
    "draw_date": "2024-11-16",
-   "random_cum_mean": 0.245,
+   "random_cum_mean": 0.145,
    "random_cum_p05": 0.0,
    "random_cum_p95": 1.0,
-   "random_mean_wins": 0.11
+   "random_mean_wins": 0.145
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 0,
    "algo_wins": 0,
    "draw_date": "2024-11-23",
-   "random_cum_mean": 0.365,
+   "random_cum_mean": 0.255,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 2.0,
-   "random_mean_wins": 0.12
+   "random_cum_p95": 1.0,
+   "random_mean_wins": 0.11
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 0,
    "algo_wins": 0,
    "draw_date": "2024-11-30",
-   "random_cum_mean": 0.53,
+   "random_cum_mean": 0.39,
    "random_cum_p05": 0.0,
    "random_cum_p95": 2.0,
-   "random_mean_wins": 0.165
+   "random_mean_wins": 0.135
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 0,
    "algo_wins": 0,
    "draw_date": "2024-12-07",
-   "random_cum_mean": 0.635,
+   "random_cum_mean": 0.485,
    "random_cum_p05": 0.0,
    "random_cum_p95": 2.0,
-   "random_mean_wins": 0.105
+   "random_mean_wins": 0.095
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 0,
    "algo_wins": 0,
    "draw_date": "2024-12-14",
-   "random_cum_mean": 0.79,
+   "random_cum_mean": 0.59,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 3.0,
-   "random_mean_wins": 0.155
+   "random_cum_p95": 2.0,
+   "random_mean_wins": 0.105
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 0,
    "algo_wins": 0,
    "draw_date": "2024-12-21",
-   "random_cum_mean": 0.905,
+   "random_cum_mean": 0.675,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 3.0,
-   "random_mean_wins": 0.115
+   "random_cum_p95": 2.0,
+   "random_mean_wins": 0.085
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 0,
    "algo_wins": 0,
    "draw_date": "2024-12-28",
-   "random_cum_mean": 1.025,
+   "random_cum_mean": 0.83,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 3.0,
-   "random_mean_wins": 0.12
+   "random_cum_p95": 2.0,
+   "random_mean_wins": 0.155
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 0,
    "algo_wins": 0,
    "draw_date": "2025-01-04",
-   "random_cum_mean": 1.105,
+   "random_cum_mean": 0.94,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 3.0,
-   "random_mean_wins": 0.08
+   "random_cum_p95": 2.0,
+   "random_mean_wins": 0.11
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 2,
    "algo_wins": 2,
    "draw_date": "2025-01-11",
-   "random_cum_mean": 1.275,
+   "random_cum_mean": 1.1,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 3.049999999999983,
-   "random_mean_wins": 0.17
+   "random_cum_p95": 3.0,
+   "random_mean_wins": 0.16
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 3,
    "algo_wins": 1,
    "draw_date": "2025-01-18",
-   "random_cum_mean": 1.385,
+   "random_cum_mean": 1.19,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 4.0,
-   "random_mean_wins": 0.11
+   "random_cum_p95": 3.0,
+   "random_mean_wins": 0.09
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 3,
    "algo_wins": 0,
    "draw_date": "2025-01-25",
-   "random_cum_mean": 1.485,
+   "random_cum_mean": 1.295,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 4.0,
-   "random_mean_wins": 0.1
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 3,
-   "algo_wins": 0,
-   "draw_date": "2025-02-01",
-   "random_cum_mean": 1.59,
-   "random_cum_p05": 0.0,
-   "random_cum_p95": 4.0,
+   "random_cum_p95": 3.0,
    "random_mean_wins": 0.105
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 3,
    "algo_wins": 0,
-   "draw_date": "2025-02-08",
-   "random_cum_mean": 1.7,
+   "draw_date": "2025-02-01",
+   "random_cum_mean": 1.38,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 4.0,
+   "random_cum_p95": 3.0,
+   "random_mean_wins": 0.085
+  },
+  {
+   "algo_best_matches": 2,
+   "algo_cum": 3,
+   "algo_wins": 0,
+   "draw_date": "2025-02-08",
+   "random_cum_mean": 1.49,
+   "random_cum_p05": 0.0,
+   "random_cum_p95": 3.049999999999983,
    "random_mean_wins": 0.11
   },
   {
@@ -167,98 +157,98 @@
    "algo_cum": 3,
    "algo_wins": 0,
    "draw_date": "2025-02-15",
-   "random_cum_mean": 1.81,
+   "random_cum_mean": 1.655,
    "random_cum_p05": 0.0,
    "random_cum_p95": 4.0,
-   "random_mean_wins": 0.11
+   "random_mean_wins": 0.165
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 3,
    "algo_wins": 0,
    "draw_date": "2025-02-22",
-   "random_cum_mean": 1.935,
+   "random_cum_mean": 1.795,
    "random_cum_p05": 0.0,
    "random_cum_p95": 4.0,
-   "random_mean_wins": 0.125
+   "random_mean_wins": 0.14
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 3,
    "algo_wins": 0,
    "draw_date": "2025-03-01",
-   "random_cum_mean": 2.08,
+   "random_cum_mean": 1.89,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 5.0,
-   "random_mean_wins": 0.145
+   "random_cum_p95": 4.0,
+   "random_mean_wins": 0.095
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 3,
    "algo_wins": 0,
    "draw_date": "2025-03-08",
-   "random_cum_mean": 2.23,
+   "random_cum_mean": 2.02,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 5.0,
-   "random_mean_wins": 0.15
+   "random_cum_p95": 4.0,
+   "random_mean_wins": 0.13
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 3,
    "algo_wins": 0,
    "draw_date": "2025-03-15",
-   "random_cum_mean": 2.34,
+   "random_cum_mean": 2.095,
    "random_cum_p05": 0.0,
    "random_cum_p95": 5.0,
-   "random_mean_wins": 0.11
+   "random_mean_wins": 0.075
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 4,
    "algo_wins": 1,
    "draw_date": "2025-03-22",
-   "random_cum_mean": 2.495,
+   "random_cum_mean": 2.205,
    "random_cum_p05": 0.0,
    "random_cum_p95": 5.0,
-   "random_mean_wins": 0.155
+   "random_mean_wins": 0.11
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-03-29",
-   "random_cum_mean": 2.64,
+   "random_cum_mean": 2.325,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 6.0,
-   "random_mean_wins": 0.145
+   "random_cum_p95": 5.0,
+   "random_mean_wins": 0.12
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-04-05",
-   "random_cum_mean": 2.785,
+   "random_cum_mean": 2.42,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 6.0,
-   "random_mean_wins": 0.145
+   "random_cum_p95": 5.0,
+   "random_mean_wins": 0.095
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-04-12",
-   "random_cum_mean": 2.905,
+   "random_cum_mean": 2.59,
    "random_cum_p05": 0.0,
-   "random_cum_p95": 6.0,
-   "random_mean_wins": 0.12
+   "random_cum_p95": 5.049999999999983,
+   "random_mean_wins": 0.17
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-04-19",
-   "random_cum_mean": 3.03,
-   "random_cum_p05": 0.9500000000000011,
+   "random_cum_mean": 2.715,
+   "random_cum_p05": 0.0,
    "random_cum_p95": 6.0,
    "random_mean_wins": 0.125
   },
@@ -267,117 +257,147 @@
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-04-26",
-   "random_cum_mean": 3.14,
+   "random_cum_mean": 2.85,
    "random_cum_p05": 0.9500000000000011,
    "random_cum_p95": 6.0,
-   "random_mean_wins": 0.11
+   "random_mean_wins": 0.135
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-05-03",
-   "random_cum_mean": 3.21,
+   "random_cum_mean": 2.94,
    "random_cum_p05": 1.0,
    "random_cum_p95": 6.0,
-   "random_mean_wins": 0.07
+   "random_mean_wins": 0.09
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-05-10",
-   "random_cum_mean": 3.305,
+   "random_cum_mean": 3.045,
    "random_cum_p05": 1.0,
    "random_cum_p95": 6.0,
-   "random_mean_wins": 0.095
+   "random_mean_wins": 0.105
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-05-17",
-   "random_cum_mean": 3.47,
+   "random_cum_mean": 3.1,
    "random_cum_p05": 1.0,
-   "random_cum_p95": 7.0,
-   "random_mean_wins": 0.165
+   "random_cum_p95": 6.0,
+   "random_mean_wins": 0.055
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-05-24",
-   "random_cum_mean": 3.545,
+   "random_cum_mean": 3.24,
    "random_cum_p05": 1.0,
-   "random_cum_p95": 7.0,
-   "random_mean_wins": 0.075
+   "random_cum_p95": 6.049999999999983,
+   "random_mean_wins": 0.14
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-05-31",
-   "random_cum_mean": 3.61,
+   "random_cum_mean": 3.34,
    "random_cum_p05": 1.0,
-   "random_cum_p95": 7.0,
-   "random_mean_wins": 0.065
+   "random_cum_p95": 6.049999999999983,
+   "random_mean_wins": 0.1
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-06-07",
-   "random_cum_mean": 3.72,
+   "random_cum_mean": 3.43,
    "random_cum_p05": 1.0,
    "random_cum_p95": 7.0,
-   "random_mean_wins": 0.11
+   "random_mean_wins": 0.09
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 4,
    "algo_wins": 0,
    "draw_date": "2025-06-14",
-   "random_cum_mean": 3.855,
+   "random_cum_mean": 3.54,
    "random_cum_p05": 1.0,
-   "random_cum_p95": 8.0,
-   "random_mean_wins": 0.135
+   "random_cum_p95": 7.0,
+   "random_mean_wins": 0.11
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 5,
    "algo_wins": 1,
    "draw_date": "2025-06-21",
-   "random_cum_mean": 3.965,
+   "random_cum_mean": 3.715,
    "random_cum_p05": 1.0,
-   "random_cum_p95": 8.0,
-   "random_mean_wins": 0.11
+   "random_cum_p95": 7.0,
+   "random_mean_wins": 0.175
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-06-28",
-   "random_cum_mean": 4.13,
+   "random_cum_mean": 3.835,
    "random_cum_p05": 1.0,
-   "random_cum_p95": 8.0,
-   "random_mean_wins": 0.165
+   "random_cum_p95": 7.0,
+   "random_mean_wins": 0.12
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-07-05",
-   "random_cum_mean": 4.245,
+   "random_cum_mean": 3.935,
    "random_cum_p05": 1.0,
-   "random_cum_p95": 8.0,
-   "random_mean_wins": 0.115
+   "random_cum_p95": 7.0,
+   "random_mean_wins": 0.1
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-07-12",
-   "random_cum_mean": 4.36,
+   "random_cum_mean": 4.08,
+   "random_cum_p05": 1.0,
+   "random_cum_p95": 7.049999999999983,
+   "random_mean_wins": 0.145
+  },
+  {
+   "algo_best_matches": 2,
+   "algo_cum": 5,
+   "algo_wins": 0,
+   "draw_date": "2025-07-19",
+   "random_cum_mean": 4.205,
+   "random_cum_p05": 1.0,
+   "random_cum_p95": 8.0,
+   "random_mean_wins": 0.125
+  },
+  {
+   "algo_best_matches": 2,
+   "algo_cum": 5,
+   "algo_wins": 0,
+   "draw_date": "2025-07-26",
+   "random_cum_mean": 4.375,
+   "random_cum_p05": 1.0,
+   "random_cum_p95": 8.0,
+   "random_mean_wins": 0.17
+  },
+  {
+   "algo_best_matches": 2,
+   "algo_cum": 5,
+   "algo_wins": 0,
+   "draw_date": "2025-08-02",
+   "random_cum_mean": 4.49,
    "random_cum_p05": 1.0,
    "random_cum_p95": 8.0,
    "random_mean_wins": 0.115
@@ -386,260 +406,230 @@
    "algo_best_matches": 2,
    "algo_cum": 5,
    "algo_wins": 0,
-   "draw_date": "2025-07-19",
-   "random_cum_mean": 4.48,
-   "random_cum_p05": 1.0,
-   "random_cum_p95": 9.0,
-   "random_mean_wins": 0.12
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 5,
-   "algo_wins": 0,
-   "draw_date": "2025-07-26",
-   "random_cum_mean": 4.6,
-   "random_cum_p05": 1.0,
-   "random_cum_p95": 9.0,
-   "random_mean_wins": 0.12
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 5,
-   "algo_wins": 0,
-   "draw_date": "2025-08-02",
-   "random_cum_mean": 4.74,
-   "random_cum_p05": 1.950000000000001,
-   "random_cum_p95": 9.0,
-   "random_mean_wins": 0.14
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 5,
-   "algo_wins": 0,
    "draw_date": "2025-08-09",
-   "random_cum_mean": 4.825,
-   "random_cum_p05": 2.0,
-   "random_cum_p95": 9.0,
-   "random_mean_wins": 0.085
+   "random_cum_mean": 4.585,
+   "random_cum_p05": 1.950000000000001,
+   "random_cum_p95": 8.0,
+   "random_mean_wins": 0.095
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-08-16",
-   "random_cum_mean": 4.945,
+   "random_cum_mean": 4.73,
    "random_cum_p05": 2.0,
-   "random_cum_p95": 9.0,
-   "random_mean_wins": 0.12
+   "random_cum_p95": 8.0,
+   "random_mean_wins": 0.145
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-08-23",
-   "random_cum_mean": 5.075,
+   "random_cum_mean": 4.85,
    "random_cum_p05": 2.0,
-   "random_cum_p95": 9.0,
-   "random_mean_wins": 0.13
+   "random_cum_p95": 8.0,
+   "random_mean_wins": 0.12
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-08-30",
-   "random_cum_mean": 5.175,
+   "random_cum_mean": 4.935,
    "random_cum_p05": 2.0,
-   "random_cum_p95": 9.0,
-   "random_mean_wins": 0.1
+   "random_cum_p95": 8.0,
+   "random_mean_wins": 0.085
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-09-06",
-   "random_cum_mean": 5.355,
+   "random_cum_mean": 5.045,
    "random_cum_p05": 2.0,
-   "random_cum_p95": 9.049999999999983,
-   "random_mean_wins": 0.18
+   "random_cum_p95": 8.049999999999983,
+   "random_mean_wins": 0.11
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-09-13",
-   "random_cum_mean": 5.465,
+   "random_cum_mean": 5.145,
    "random_cum_p05": 2.0,
-   "random_cum_p95": 10.0,
-   "random_mean_wins": 0.11
+   "random_cum_p95": 9.0,
+   "random_mean_wins": 0.1
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-09-20",
-   "random_cum_mean": 5.595,
+   "random_cum_mean": 5.21,
    "random_cum_p05": 2.0,
-   "random_cum_p95": 10.0,
-   "random_mean_wins": 0.13
+   "random_cum_p95": 9.0,
+   "random_mean_wins": 0.065
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 5,
    "algo_wins": 0,
    "draw_date": "2025-09-27",
-   "random_cum_mean": 5.755,
+   "random_cum_mean": 5.305,
    "random_cum_p05": 2.0,
-   "random_cum_p95": 10.049999999999983,
-   "random_mean_wins": 0.16
+   "random_cum_p95": 9.0,
+   "random_mean_wins": 0.095
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 6,
    "algo_wins": 1,
    "draw_date": "2025-10-04",
-   "random_cum_mean": 5.86,
+   "random_cum_mean": 5.43,
    "random_cum_p05": 2.0,
-   "random_cum_p95": 10.049999999999983,
-   "random_mean_wins": 0.105
+   "random_cum_p95": 9.0,
+   "random_mean_wins": 0.125
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-10-11",
-   "random_cum_mean": 5.96,
+   "random_cum_mean": 5.565,
    "random_cum_p05": 2.0,
-   "random_cum_p95": 11.0,
-   "random_mean_wins": 0.1
+   "random_cum_p95": 9.049999999999983,
+   "random_mean_wins": 0.135
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-10-18",
-   "random_cum_mean": 6.1,
-   "random_cum_p05": 2.950000000000001,
-   "random_cum_p95": 11.0,
-   "random_mean_wins": 0.14
+   "random_cum_mean": 5.695,
+   "random_cum_p05": 2.0,
+   "random_cum_p95": 10.0,
+   "random_mean_wins": 0.13
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-10-25",
-   "random_cum_mean": 6.19,
-   "random_cum_p05": 2.950000000000001,
-   "random_cum_p95": 11.0,
-   "random_mean_wins": 0.09
+   "random_cum_mean": 5.84,
+   "random_cum_p05": 2.0,
+   "random_cum_p95": 10.0,
+   "random_mean_wins": 0.145
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-11-01",
-   "random_cum_mean": 6.3,
-   "random_cum_p05": 3.0,
-   "random_cum_p95": 11.0,
-   "random_mean_wins": 0.11
+   "random_cum_mean": 5.965,
+   "random_cum_p05": 2.0,
+   "random_cum_p95": 10.0,
+   "random_mean_wins": 0.125
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-11-08",
-   "random_cum_mean": 6.48,
-   "random_cum_p05": 3.0,
-   "random_cum_p95": 11.049999999999983,
-   "random_mean_wins": 0.18
+   "random_cum_mean": 6.16,
+   "random_cum_p05": 2.0,
+   "random_cum_p95": 10.0,
+   "random_mean_wins": 0.195
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-11-15",
-   "random_cum_mean": 6.59,
+   "random_cum_mean": 6.31,
    "random_cum_p05": 3.0,
-   "random_cum_p95": 11.049999999999983,
-   "random_mean_wins": 0.11
+   "random_cum_p95": 10.0,
+   "random_mean_wins": 0.15
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-11-22",
-   "random_cum_mean": 6.725,
+   "random_cum_mean": 6.4,
    "random_cum_p05": 3.0,
-   "random_cum_p95": 11.049999999999983,
-   "random_mean_wins": 0.135
+   "random_cum_p95": 10.0,
+   "random_mean_wins": 0.09
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-11-29",
-   "random_cum_mean": 6.83,
+   "random_cum_mean": 6.51,
    "random_cum_p05": 3.0,
-   "random_cum_p95": 11.049999999999983,
-   "random_mean_wins": 0.105
+   "random_cum_p95": 10.0,
+   "random_mean_wins": 0.11
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-12-06",
-   "random_cum_mean": 6.93,
+   "random_cum_mean": 6.605,
    "random_cum_p05": 3.0,
-   "random_cum_p95": 12.0,
-   "random_mean_wins": 0.1
+   "random_cum_p95": 10.0,
+   "random_mean_wins": 0.095
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 6,
    "algo_wins": 0,
    "draw_date": "2025-12-13",
-   "random_cum_mean": 7.045,
+   "random_cum_mean": 6.685,
    "random_cum_p05": 3.0,
-   "random_cum_p95": 12.0,
-   "random_mean_wins": 0.115
+   "random_cum_p95": 10.049999999999983,
+   "random_mean_wins": 0.08
   },
   {
    "algo_best_matches": 4,
    "algo_cum": 7,
    "algo_wins": 1,
    "draw_date": "2025-12-20",
-   "random_cum_mean": 7.15,
+   "random_cum_mean": 6.78,
    "random_cum_p05": 3.0,
-   "random_cum_p95": 12.0,
-   "random_mean_wins": 0.105
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 7,
-   "algo_wins": 0,
-   "draw_date": "2025-12-27",
-   "random_cum_mean": 7.25,
-   "random_cum_p05": 3.0,
-   "random_cum_p95": 12.0,
-   "random_mean_wins": 0.1
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 7,
-   "algo_wins": 0,
-   "draw_date": "2026-01-03",
-   "random_cum_mean": 7.345,
-   "random_cum_p05": 3.0,
-   "random_cum_p95": 12.0,
+   "random_cum_p95": 11.0,
    "random_mean_wins": 0.095
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 7,
    "algo_wins": 0,
+   "draw_date": "2025-12-27",
+   "random_cum_mean": 6.895,
+   "random_cum_p05": 3.0,
+   "random_cum_p95": 11.0,
+   "random_mean_wins": 0.115
+  },
+  {
+   "algo_best_matches": 2,
+   "algo_cum": 7,
+   "algo_wins": 0,
+   "draw_date": "2026-01-03",
+   "random_cum_mean": 6.98,
+   "random_cum_p05": 3.0,
+   "random_cum_p95": 11.0,
+   "random_mean_wins": 0.085
+  },
+  {
+   "algo_best_matches": 2,
+   "algo_cum": 7,
+   "algo_wins": 0,
    "draw_date": "2026-01-10",
-   "random_cum_mean": 7.47,
-   "random_cum_p05": 3.950000000000001,
-   "random_cum_p95": 12.0,
+   "random_cum_mean": 7.105,
+   "random_cum_p05": 3.0,
+   "random_cum_p95": 11.0,
    "random_mean_wins": 0.125
   },
   {
@@ -647,29 +637,29 @@
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-01-17",
-   "random_cum_mean": 7.545,
-   "random_cum_p05": 3.950000000000001,
-   "random_cum_p95": 12.0,
-   "random_mean_wins": 0.075
+   "random_cum_mean": 7.21,
+   "random_cum_p05": 3.0,
+   "random_cum_p95": 11.0,
+   "random_mean_wins": 0.105
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-01-24",
-   "random_cum_mean": 7.655,
-   "random_cum_p05": 3.950000000000001,
-   "random_cum_p95": 12.049999999999983,
-   "random_mean_wins": 0.11
+   "random_cum_mean": 7.345,
+   "random_cum_p05": 3.0,
+   "random_cum_p95": 11.0,
+   "random_mean_wins": 0.135
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-01-31",
-   "random_cum_mean": 7.77,
-   "random_cum_p05": 3.950000000000001,
-   "random_cum_p95": 13.0,
+   "random_cum_mean": 7.46,
+   "random_cum_p05": 3.0,
+   "random_cum_p95": 11.049999999999983,
    "random_mean_wins": 0.115
   },
   {
@@ -677,9 +667,9 @@
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-02-07",
-   "random_cum_mean": 7.88,
-   "random_cum_p05": 4.0,
-   "random_cum_p95": 13.0,
+   "random_cum_mean": 7.57,
+   "random_cum_p05": 3.0,
+   "random_cum_p95": 11.049999999999983,
    "random_mean_wins": 0.11
   },
   {
@@ -687,169 +677,169 @@
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-02-14",
-   "random_cum_mean": 7.97,
-   "random_cum_p05": 4.0,
-   "random_cum_p95": 13.0,
-   "random_mean_wins": 0.09
+   "random_cum_mean": 7.695,
+   "random_cum_p05": 3.0,
+   "random_cum_p95": 12.0,
+   "random_mean_wins": 0.125
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-02-21",
-   "random_cum_mean": 8.145,
-   "random_cum_p05": 4.0,
-   "random_cum_p95": 13.0,
-   "random_mean_wins": 0.175
+   "random_cum_mean": 7.81,
+   "random_cum_p05": 3.0,
+   "random_cum_p95": 12.0,
+   "random_mean_wins": 0.115
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-02-28",
-   "random_cum_mean": 8.245,
-   "random_cum_p05": 4.0,
-   "random_cum_p95": 13.0,
-   "random_mean_wins": 0.1
+   "random_cum_mean": 7.895,
+   "random_cum_p05": 3.950000000000001,
+   "random_cum_p95": 12.0,
+   "random_mean_wins": 0.085
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-03-07",
-   "random_cum_mean": 8.36,
-   "random_cum_p05": 4.0,
-   "random_cum_p95": 13.0,
-   "random_mean_wins": 0.115
+   "random_cum_mean": 8.04,
+   "random_cum_p05": 3.950000000000001,
+   "random_cum_p95": 12.0,
+   "random_mean_wins": 0.145
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-03-14",
-   "random_cum_mean": 8.485,
-   "random_cum_p05": 4.0,
-   "random_cum_p95": 13.0,
-   "random_mean_wins": 0.125
+   "random_cum_mean": 8.14,
+   "random_cum_p05": 3.950000000000001,
+   "random_cum_p95": 12.0,
+   "random_mean_wins": 0.1
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 7,
    "algo_wins": 0,
    "draw_date": "2026-03-21",
-   "random_cum_mean": 8.58,
-   "random_cum_p05": 4.0,
-   "random_cum_p95": 13.0,
-   "random_mean_wins": 0.095
+   "random_cum_mean": 8.295,
+   "random_cum_p05": 3.950000000000001,
+   "random_cum_p95": 12.0,
+   "random_mean_wins": 0.155
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 8,
    "algo_wins": 1,
    "draw_date": "2026-03-28",
-   "random_cum_mean": 8.7,
-   "random_cum_p05": 4.950000000000001,
-   "random_cum_p95": 13.049999999999983,
-   "random_mean_wins": 0.12
+   "random_cum_mean": 8.45,
+   "random_cum_p05": 3.950000000000001,
+   "random_cum_p95": 13.0,
+   "random_mean_wins": 0.155
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 8,
    "algo_wins": 0,
    "draw_date": "2026-04-04",
-   "random_cum_mean": 8.82,
-   "random_cum_p05": 5.0,
-   "random_cum_p95": 14.0,
-   "random_mean_wins": 0.12
+   "random_cum_mean": 8.595,
+   "random_cum_p05": 4.0,
+   "random_cum_p95": 13.0,
+   "random_mean_wins": 0.145
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 8,
    "algo_wins": 0,
    "draw_date": "2026-04-11",
-   "random_cum_mean": 8.935,
-   "random_cum_p05": 5.0,
-   "random_cum_p95": 14.0,
-   "random_mean_wins": 0.115
+   "random_cum_mean": 8.685,
+   "random_cum_p05": 4.0,
+   "random_cum_p95": 13.0,
+   "random_mean_wins": 0.09
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 9,
    "algo_wins": 1,
    "draw_date": "2026-04-18",
-   "random_cum_mean": 9.01,
-   "random_cum_p05": 5.0,
-   "random_cum_p95": 14.0,
-   "random_mean_wins": 0.075
+   "random_cum_mean": 8.78,
+   "random_cum_p05": 4.0,
+   "random_cum_p95": 13.0,
+   "random_mean_wins": 0.095
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 9,
    "algo_wins": 0,
    "draw_date": "2026-04-25",
-   "random_cum_mean": 9.135,
-   "random_cum_p05": 5.0,
-   "random_cum_p95": 14.0,
-   "random_mean_wins": 0.125
+   "random_cum_mean": 8.935,
+   "random_cum_p05": 4.0,
+   "random_cum_p95": 13.0,
+   "random_mean_wins": 0.155
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 9,
    "algo_wins": 0,
    "draw_date": "2026-05-02",
-   "random_cum_mean": 9.26,
-   "random_cum_p05": 5.0,
-   "random_cum_p95": 14.0,
-   "random_mean_wins": 0.125
+   "random_cum_mean": 9.045,
+   "random_cum_p05": 4.0,
+   "random_cum_p95": 13.049999999999983,
+   "random_mean_wins": 0.11
   },
   {
    "algo_best_matches": 1,
    "algo_cum": 10,
    "algo_wins": 1,
    "draw_date": "2026-05-09",
-   "random_cum_mean": 9.4,
-   "random_cum_p05": 5.0,
+   "random_cum_mean": 9.175,
+   "random_cum_p05": 4.0,
    "random_cum_p95": 14.0,
-   "random_mean_wins": 0.14
+   "random_mean_wins": 0.13
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 10,
    "algo_wins": 0,
    "draw_date": "2026-05-16",
-   "random_cum_mean": 9.54,
-   "random_cum_p05": 5.0,
+   "random_cum_mean": 9.365,
+   "random_cum_p05": 4.0,
    "random_cum_p95": 14.0,
-   "random_mean_wins": 0.14
+   "random_mean_wins": 0.19
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 10,
    "algo_wins": 0,
    "draw_date": "2026-05-23",
-   "random_cum_mean": 9.655,
-   "random_cum_p05": 5.950000000000001,
-   "random_cum_p95": 14.049999999999983,
-   "random_mean_wins": 0.115
+   "random_cum_mean": 9.485,
+   "random_cum_p05": 4.0,
+   "random_cum_p95": 14.0,
+   "random_mean_wins": 0.12
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 11,
    "algo_wins": 1,
    "draw_date": "2026-05-30",
-   "random_cum_mean": 9.79,
-   "random_cum_p05": 6.0,
-   "random_cum_p95": 15.0,
-   "random_mean_wins": 0.135
+   "random_cum_mean": 9.58,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 14.0,
+   "random_mean_wins": 0.095
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 11,
    "algo_wins": 0,
    "draw_date": "2026-06-06",
-   "random_cum_mean": 9.915,
-   "random_cum_p05": 6.0,
-   "random_cum_p95": 15.0,
+   "random_cum_mean": 9.705,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 14.0,
    "random_mean_wins": 0.125
   },
   {
@@ -857,18 +847,18 @@
    "algo_cum": 11,
    "algo_wins": 0,
    "draw_date": "2026-06-13",
-   "random_cum_mean": 10.065,
-   "random_cum_p05": 6.0,
-   "random_cum_p95": 15.0,
-   "random_mean_wins": 0.15
+   "random_cum_mean": 9.865,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 14.049999999999983,
+   "random_mean_wins": 0.16
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 11,
    "algo_wins": 0,
    "draw_date": "2026-06-20",
-   "random_cum_mean": 10.15,
-   "random_cum_p05": 6.0,
+   "random_cum_mean": 9.95,
+   "random_cum_p05": 5.0,
    "random_cum_p95": 15.0,
    "random_mean_wins": 0.085
   },
@@ -877,59 +867,59 @@
    "algo_cum": 11,
    "algo_wins": 0,
    "draw_date": "2026-06-27",
-   "random_cum_mean": 10.26,
-   "random_cum_p05": 6.0,
+   "random_cum_mean": 10.035,
+   "random_cum_p05": 5.0,
    "random_cum_p95": 15.0,
-   "random_mean_wins": 0.11
+   "random_mean_wins": 0.085
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 11,
    "algo_wins": 0,
    "draw_date": "2026-07-04",
-   "random_cum_mean": 10.34,
-   "random_cum_p05": 6.0,
-   "random_cum_p95": 15.049999999999983,
-   "random_mean_wins": 0.08
+   "random_cum_mean": 10.16,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 15.0,
+   "random_mean_wins": 0.125
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 12,
    "algo_wins": 1,
    "draw_date": "2026-07-11",
-   "random_cum_mean": 10.415,
-   "random_cum_p05": 6.0,
-   "random_cum_p95": 15.049999999999983,
-   "random_mean_wins": 0.075
+   "random_cum_mean": 10.26,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 15.0,
+   "random_mean_wins": 0.1
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 12,
    "algo_wins": 0,
    "draw_date": "2026-07-18",
-   "random_cum_mean": 10.54,
-   "random_cum_p05": 6.0,
-   "random_cum_p95": 16.0,
-   "random_mean_wins": 0.125
+   "random_cum_mean": 10.345,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 15.0,
+   "random_mean_wins": 0.085
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 12,
    "algo_wins": 0,
    "draw_date": "2026-07-25",
-   "random_cum_mean": 10.645,
-   "random_cum_p05": 6.950000000000001,
-   "random_cum_p95": 16.0,
-   "random_mean_wins": 0.105
+   "random_cum_mean": 10.445,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 15.0,
+   "random_mean_wins": 0.1
   },
   {
    "algo_best_matches": 4,
    "algo_cum": 13,
    "algo_wins": 1,
    "draw_date": "2026-08-01",
-   "random_cum_mean": 10.77,
-   "random_cum_p05": 6.950000000000001,
-   "random_cum_p95": 16.0,
+   "random_cum_mean": 10.57,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 15.0,
    "random_mean_wins": 0.125
   },
   {
@@ -937,59 +927,59 @@
    "algo_cum": 13,
    "algo_wins": 0,
    "draw_date": "2026-08-08",
-   "random_cum_mean": 10.905,
-   "random_cum_p05": 6.950000000000001,
-   "random_cum_p95": 16.0,
-   "random_mean_wins": 0.135
+   "random_cum_mean": 10.67,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 15.0,
+   "random_mean_wins": 0.1
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 13,
    "algo_wins": 0,
    "draw_date": "2026-08-15",
-   "random_cum_mean": 11.03,
-   "random_cum_p05": 7.0,
-   "random_cum_p95": 16.0,
-   "random_mean_wins": 0.125
+   "random_cum_mean": 10.79,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 15.0,
+   "random_mean_wins": 0.12
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 13,
    "algo_wins": 0,
    "draw_date": "2026-08-22",
-   "random_cum_mean": 11.13,
-   "random_cum_p05": 7.0,
-   "random_cum_p95": 16.0,
-   "random_mean_wins": 0.1
+   "random_cum_mean": 10.915,
+   "random_cum_p05": 5.0,
+   "random_cum_p95": 15.049999999999983,
+   "random_mean_wins": 0.125
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 13,
    "algo_wins": 0,
    "draw_date": "2026-08-29",
-   "random_cum_mean": 11.27,
-   "random_cum_p05": 7.0,
+   "random_cum_mean": 11.0,
+   "random_cum_p05": 5.950000000000001,
    "random_cum_p95": 16.0,
-   "random_mean_wins": 0.14
+   "random_mean_wins": 0.085
   },
   {
    "algo_best_matches": 3,
    "algo_cum": 14,
    "algo_wins": 1,
    "draw_date": "2026-09-05",
-   "random_cum_mean": 11.435,
-   "random_cum_p05": 7.0,
-   "random_cum_p95": 17.0,
-   "random_mean_wins": 0.165
+   "random_cum_mean": 11.145,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 16.0,
+   "random_mean_wins": 0.145
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 14,
    "algo_wins": 0,
    "draw_date": "2026-09-12",
-   "random_cum_mean": 11.545,
-   "random_cum_p05": 7.0,
-   "random_cum_p95": 17.0,
+   "random_cum_mean": 11.255,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 16.0,
    "random_mean_wins": 0.11
   },
   {
@@ -997,87 +987,97 @@
    "algo_cum": 14,
    "algo_wins": 0,
    "draw_date": "2026-09-19",
-   "random_cum_mean": 11.66,
-   "random_cum_p05": 7.0,
-   "random_cum_p95": 17.0,
-   "random_mean_wins": 0.115
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 14,
-   "algo_wins": 0,
-   "draw_date": "2026-09-26",
-   "random_cum_mean": 11.745,
-   "random_cum_p05": 7.0,
-   "random_cum_p95": 17.0,
-   "random_mean_wins": 0.085
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 14,
-   "algo_wins": 0,
-   "draw_date": "2026-10-03",
-   "random_cum_mean": 11.83,
-   "random_cum_p05": 7.0,
-   "random_cum_p95": 17.049999999999983,
-   "random_mean_wins": 0.085
-  },
-  {
-   "algo_best_matches": 2,
-   "algo_cum": 14,
-   "algo_wins": 0,
-   "draw_date": "2026-10-10",
-   "random_cum_mean": 12.035,
-   "random_cum_p05": 8.0,
-   "random_cum_p95": 17.049999999999983,
-   "random_mean_wins": 0.205
-  },
-  {
-   "algo_best_matches": 3,
-   "algo_cum": 14,
-   "algo_wins": 0,
-   "draw_date": "2026-10-17",
-   "random_cum_mean": 12.16,
-   "random_cum_p05": 8.0,
-   "random_cum_p95": 18.0,
+   "random_cum_mean": 11.38,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 16.049999999999983,
    "random_mean_wins": 0.125
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 14,
    "algo_wins": 0,
+   "draw_date": "2026-09-26",
+   "random_cum_mean": 11.495,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 16.049999999999983,
+   "random_mean_wins": 0.115
+  },
+  {
+   "algo_best_matches": 2,
+   "algo_cum": 14,
+   "algo_wins": 0,
+   "draw_date": "2026-10-03",
+   "random_cum_mean": 11.6,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 17.0,
+   "random_mean_wins": 0.105
+  },
+  {
+   "algo_best_matches": 2,
+   "algo_cum": 14,
+   "algo_wins": 0,
+   "draw_date": "2026-10-10",
+   "random_cum_mean": 11.72,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 17.0,
+   "random_mean_wins": 0.12
+  },
+  {
+   "algo_best_matches": 3,
+   "algo_cum": 14,
+   "algo_wins": 0,
+   "draw_date": "2026-10-17",
+   "random_cum_mean": 11.895,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 17.0,
+   "random_mean_wins": 0.175
+  },
+  {
+   "algo_best_matches": 2,
+   "algo_cum": 14,
+   "algo_wins": 0,
    "draw_date": "2026-10-24",
-   "random_cum_mean": 12.29,
-   "random_cum_p05": 8.0,
-   "random_cum_p95": 18.0,
-   "random_mean_wins": 0.13
+   "random_cum_mean": 12.0,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 17.0,
+   "random_mean_wins": 0.105
   },
   {
    "algo_best_matches": 2,
    "algo_cum": 14,
    "algo_wins": 0,
    "draw_date": "2026-10-31",
-   "random_cum_mean": 12.39,
-   "random_cum_p05": 8.0,
-   "random_cum_p95": 18.0,
-   "random_mean_wins": 0.1
+   "random_cum_mean": 12.105,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 17.049999999999983,
+   "random_mean_wins": 0.105
+  },
+  {
+   "algo_best_matches": 1,
+   "algo_cum": 14,
+   "algo_wins": 0,
+   "draw_date": "2026-11-07",
+   "random_cum_mean": 12.23,
+   "random_cum_p05": 6.0,
+   "random_cum_p95": 17.049999999999983,
+   "random_mean_wins": 0.125
   }
  ],
  "random": {
   "divisions": {
    "1": 0.0,
    "2": 0.0,
-   "3": 0.05,
-   "4": 1.415,
-   "5": 3.57,
-   "6": 7.355
+   "3": 0.035,
+   "4": 1.44,
+   "5": 3.725,
+   "6": 7.03
   },
   "games": 1040,
-  "mean_matches": 0.8009999999999996,
-  "prize_games": 12.39,
-  "prize_games_p05": 8.0,
-  "prize_games_p95": 18.0,
-  "prize_rate": 0.01191346153846154
+  "mean_matches": 0.8014855769230771,
+  "prize_games": 12.23,
+  "prize_games_p05": 6.0,
+  "prize_games_p95": 17.049999999999983,
+  "prize_rate": 0.011759615384615386
  },
  "random_trials": 200,
  "theory": {
@@ -1093,5 +1093,5 @@
   "prize_games": 12.173464652194092,
   "prize_rate": 0.01170525447326355
  },
- "verdict": "LottoLens picks won a prize in 14 of 1040 games. Random picks averaged 12.4 (90% of random trials fell between 8 and 18). That's no meaningful edge: the algorithm sits within what random picks normally do. This is the expected result. Every combination has exactly the same chance in every draw, and past results don't change future odds."
+ "verdict": "LottoLens picks won a prize in 14 of 1040 games. Random picks averaged 12.2 (90% of random trials fell between 6 and 17). That's no meaningful edge: the algorithm sits within what random picks normally do. This is the expected result. Every combination has exactly the same chance in every draw, and past results don't change future odds."
 }
